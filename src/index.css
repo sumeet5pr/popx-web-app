@@ -1,0 +1,147 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+:root {
+  --primary: #6C25FF;
+  --secondary-premium: #F8F7FF; /* A slightly softer background tint */
+  --text-dark: #1D2226;
+  --text-muted: #7D8592;
+  --success: #22C55E;
+  --danger-light: #FEE2E2;
+  --danger-text: #EF4444;
+  --border-color: #E2E8F0;
+  --box-shadow-subtle: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'Poppins', sans-serif;
+  transition: all 0.3s ease; /* Global transition for smooth state changes */
+}
+
+body {
+  background: linear-gradient(135deg, #DFE6E9 0%, #B2BEC3 100%);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+/* Simulated Mobile Frame mimicking modern spec apps */
+.app-shell {
+  width: 100vw;
+  height: 100vh;
+  background: #ffffff;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  overflow-x: hidden;
+}
+
+@media (min-width: 480px) {
+  .app-shell {
+    width: 375px;
+    height: 812px;
+    border-radius: 32px;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.25);
+    border: 8px solid #1a1a1a;
+  }
+}
+
+.page-container {
+  padding: 30px;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+/* Enhanced Typography */
+h1 {
+  font-size: 30px;
+  font-weight: 700;
+  color: var(--text-dark);
+  letter-spacing: -0.5px;
+}
+
+h2 {
+  font-size: 24px;
+  font-weight: 600;
+  color: var(--text-dark);
+}
+
+.subtitle {
+  font-size: 14px;
+  color: var(--text-muted);
+  line-height: 1.6;
+  margin-top: 8px;
+}
+
+/* Minimalist Outlined Input Fields with floating effect on focus */
+.input-wrapper {
+  position: relative;
+  margin-bottom: 24px;
+}
+
+.input-wrapper input {
+  width: 100%;
+  padding: 16px;
+  border: 1.5px solid var(--border-color);
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 400;
+  outline: none;
+  background: transparent;
+}
+
+.input-wrapper input:focus {
+  border-color: var(--primary);
+  box-shadow: 0 0 0 4px rgba(108, 37, 255, 0.1);
+}
+
+.input-wrapper label {
+  position: absolute;
+  left: 12px;
+  top: -9px;
+  background: #FFF;
+  padding: 0 5px;
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--primary);
+}
+
+/* Premium Buttons with subtle hover micro-interaction */
+.btn-block {
+  width: 100%;
+  padding: 16px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  border: none;
+  text-align: center;
+}
+
+.btn-block:active {
+  transform: translateY(1px) scale(0.99);
+}
+
+.btn-primary {
+  background: var(--primary);
+  color: #FFFFFF;
+}
+
+.btn-primary:hover {
+  background: #5A1FD3; /* Darker tint for hover */
+}
+
+.btn-secondary {
+  background: var(--secondary-premium);
+  color: var(--text-dark);
+  border: 1.5px solid var(--border-color);
+}
+
+.btn-secondary:hover {
+  border-color: var(--primary);
+  color: var(--primary);
+}
